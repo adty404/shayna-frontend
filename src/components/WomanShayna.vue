@@ -44,7 +44,7 @@
 </template>
 
 <script>
-import carousel from "vue-owl-carousel";
+import carousel from "@/components/OwlCarousel.vue";
 import axios from "axios";
 
 export default {

@@ -5,27 +5,27 @@
             <carousel class="logo-carousel" :loop="true" :autoplay="true" :items="5" :dots="false" :nav="false">
                 <div class="logo-item">
                     <div class="tablecell-inner">
-                        <img src="img/logo-carousel/logo-1.png" alt="" />
+                        <img src="/img/logo-carousel/logo-1.png" alt="" />
                     </div>
                 </div>
                 <div class="logo-item">
                     <div class="tablecell-inner">
-                        <img src="img/logo-carousel/logo-2.png" alt="" />
+                        <img src="/img/logo-carousel/logo-2.png" alt="" />
                     </div>
                 </div>
                 <div class="logo-item">
                     <div class="tablecell-inner">
-                        <img src="img/logo-carousel/logo-3.png" alt="" />
+                        <img src="/img/logo-carousel/logo-3.png" alt="" />
                     </div>
                 </div>
                 <div class="logo-item">
                     <div class="tablecell-inner">
-                        <img src="img/logo-carousel/logo-4.png" alt="" />
+                        <img src="/img/logo-carousel/logo-4.png" alt="" />
                     </div>
                 </div>
                 <div class="logo-item">
                     <div class="tablecell-inner">
-                        <img src="img/logo-carousel/logo-5.png" alt="" />
+                        <img src="/img/logo-carousel/logo-5.png" alt="" />
                     </div>
                 </div>
             </carousel>
@@ -35,7 +35,7 @@
 </template>
 
 <script>
-    import carousel from "vue-owl-carousel";
+    import carousel from "@/components/OwlCarousel.vue";
 
     export default {
         name: "PartnerShayna",

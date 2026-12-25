@@ -53,7 +53,7 @@
 </template>
 
 <script>
-import carousel from 'vue-owl-carousel'
+import carousel from '@/components/OwlCarousel.vue'
 
 export default {
     name: 'HeroShayna',
